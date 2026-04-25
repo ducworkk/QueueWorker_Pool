@@ -1,5 +1,5 @@
 [project]
 name = "queueworker-pool"
-version = "0.8.3"
+version = "0.9.4"
 description = "Asyncio worker pool with dead-letter queue and graceful shutdown"
 requires-python = ">=3.11"
